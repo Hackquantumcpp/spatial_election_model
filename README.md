@@ -1,0 +1,1 @@
+Basic spatial election model.
